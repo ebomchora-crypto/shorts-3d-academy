@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import { ArrowDown, ArrowRight, Check, ChevronDown, FileText, Gift, MessageCircle, Play, ShieldCheck, Sparkles, Users, WandSparkles, Zap, Clapperboard } from "lucide-react";
+import { ArrowDown, ArrowRight, Check, ChevronDown, FileText, Gift, MessageCircle, Play, ShieldCheck, Sparkles, Users, WandSparkles, Zap } from "lucide-react";
 
 const CHECKOUT = "https://pay.cakto.com.br/kb8jhfh_1410825";
 const modules = [
