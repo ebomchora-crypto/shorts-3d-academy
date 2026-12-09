@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { ArrowDown, ArrowRight, Check, ChevronDown, FileText, Gift, MessageCircle, Play, ShieldCheck, Sparkles, Users, WandSparkles, Zap, Clapperboard } from "lucide-react";
 
 const CHECKOUT = "https://pay.cakto.com.br/kb8jhfh_1410825";
@@ -31,7 +31,7 @@ const faq = [
  ["Vou viralizar ou ganhar dinheiro?","Não há garantia de visualizações, inscritos ou ganhos. O treinamento ensina um processo de criação; resultados dependem do conteúdo, execução e consistência."],
  ["E se eu não gostar?","A oferta informa garantia de 7 dias. Consulte as condições e solicite o reembolso dentro do prazo pela plataforma de pagamento."]
 ];
-function Buy({children="Quero criar meus Shorts 3D"}:{children?:React.ReactNode}){return <a className="btn" href={CHECKOUT} target="_blank" rel="noreferrer">{children}<ArrowRight size={17}/></a>}
+function Buy({children="Quero criar meus Shorts 3D"}:{children?:ReactNode}){return <a className="btn" href={CHECKOUT} target="_blank" rel="noreferrer">{children}<ArrowRight size={17}/></a>}
 
 function Hero(){return <section className="hero wrap"><div className="hero-copy"><div className="eyebrow">MÉTODO JUNIN DO GRAU</div><h1>Crie Shorts 3D<br/>com IA. <i>Sem complicar.</i></h1><p>Aprenda a criar vídeos curtos com personagens 3D usando inteligência artificial — mesmo sem saber modelar, animar ou aparecer no vídeo.</p><div className="hero-actions"><a className="btn" href="#oferta">Quero conhecer o curso <ArrowDown size={17}/></a><small>Videoaulas + PDFs + comunidade</small></div><div className="trust"><span><Check/>Acesso digital</span><span><Check/>7 dias de garantia</span><span><Check/>Compra segura</span></div></div><div className="hero-visual"><div className="glow"/><div className="note note-a">sua ideia → vídeo</div><div className="phone"><div className="phone-head">● ● ● <b>SHORTS 3D</b></div><div className="scene"><div className="building"/><div className="person p1"><i/><b/></div><div className="person p2"><i/><b/></div><label>UMA NOVA HISTÓRIA COMEÇA AQUI</label></div><div className="phone-foot"><span>▶</span><div><b>Personagens próprios</b><small>Histórias em formato Shorts</small></div></div></div><div className="note note-b">sem Blender ✳</div><div className="stamp">IA<br/><b>3D</b></div></div></section>}
 
